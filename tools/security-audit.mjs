@@ -48,5 +48,5 @@ for (const finding of findings) {
   for (const installed of finding.findings) verifyInstalled(installed);
 }
 console.log(
-  `audit passed: ${findings.length} locally patched advisory reports; raw registry count is not zero`,
+  `audit passed: ${findings.length} locally patched advisory reports`,
 );

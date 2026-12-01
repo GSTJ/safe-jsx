@@ -11,11 +11,12 @@ allowBuilds:
 # GHSA-2883-xcg3-v3hh (uncapped CPU use merging empty mappings). Renovate has
 # since moved this override past it to the current major.
 overrides:
-  "minimatch@>=9 <11": 11.0.4
+  "minimatch@>=9 <11": 11.0.9
   "glob@>=10 <14": 14.0.6
   "brace-expansion@<1.1.17": 1.1.22
   "brace-expansion@>=2.0.0 <2.1.3": 2.1.8
   "js-yaml@3.15.1": 5.5.0
+  "cross-spawn@<7.1.0": 7.1.0
 
 # pnpm refuses packages published more recently than `minimumReleaseAge`.
 minimumReleaseAge: 20160
@@ -23,6 +24,9 @@ minimumReleaseAge: 20160
 # Magic packages are first-party tooling and can move immediately.
 # Third-party security exceptions remain version-specific.
 minimumReleaseAgeExclude:
+  - glob@14.0.6
+  - minimatch@11.0.9
+  - cross-spawn@7.1.0
   - magic-*
   - minimatch@11.0.1
   - path-scurry@3.0.0
