@@ -10,7 +10,7 @@ permissions:
 
 jobs:
   ci:
-    uses: GSTJ/magic/.github/workflows/ci.yml@ca50d1e7c84d606a4f3a34b17d32516b7a01b018 # v2.0.7
+    uses: GSTJ/magic/.github/workflows/ci.yml@6965def3a6563e630d2230378322b55b2340fbb8 # v2.0.8
     with:
       node-version: "24"
       build-command: pnpm run build
