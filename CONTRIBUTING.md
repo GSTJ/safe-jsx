@@ -159,7 +159,9 @@ git push origin "v${RELEASE_VERSION}"
 commit while the tag is unpublished. It refuses to change a tag that already
 exists on `origin`. Create the GitHub release from that tag and use the output
 from `pnpm run release-notes` as its body; the release event publishes the npm
-package with provenance.
+package with provenance through npm trusted publishing, so no npm token is
+involved. The trusted publisher on npmjs.com names this repo and
+`npm-publish.yml`; renaming the workflow means updating it there too.
 
 Thank you for considering contributing to @gstj/safe-jsx!
 
