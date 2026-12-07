@@ -7,6 +7,46 @@ under their own heading, from either a `!` after the type or a
 Releases up to 1.3.8 are kept as they were published, in
 tools/changelog-history.md.
 
+## [2.0.1](https://github.com/GSTJ/safe-jsx/compare/v2.0.0...v2.0.1) (2026-12-07)
+
+### Bug Fixes
+
+* **deps:** cover affected minimatch 11 versions ([#212](https://github.com/GSTJ/safe-jsx/issues/212)) ([eb1401b](https://github.com/GSTJ/safe-jsx/commit/eb1401b24ae2dd16df15383c88bf582ce42bafb8))
+* **deps:** patch cross-spawn and minimatch advisories ([#215](https://github.com/GSTJ/safe-jsx/issues/215)) ([7225780](https://github.com/GSTJ/safe-jsx/commit/72257806221dc9c0075121cc0a67a33d8fbda60c))
+* **deps:** patch glob ignore amplification and cross-spawn injection ([#206](https://github.com/GSTJ/safe-jsx/issues/206)) ([618f527](https://github.com/GSTJ/safe-jsx/commit/618f527897dbcee8f9d5cde0808d21a8dd849dc0))
+
+### Chores
+
+* **deps:** lock file maintenance ([#216](https://github.com/GSTJ/safe-jsx/issues/216)) ([94f9b03](https://github.com/GSTJ/safe-jsx/commit/94f9b03e8553e15b766191a1a520f0795bdf2f22))
+* **deps:** update dependency @types/estree to v1.0.10 ([#181](https://github.com/GSTJ/safe-jsx/issues/181)) ([983386c](https://github.com/GSTJ/safe-jsx/commit/983386c6eb9832b76bd18d7132f0d5f45bfbcb58))
+* **deps:** update dependency @types/node to v26.6.6 ([#179](https://github.com/GSTJ/safe-jsx/issues/179)) ([91fb32b](https://github.com/GSTJ/safe-jsx/commit/91fb32b47a5dea2171775c7f4b62eb2a05a5256c))
+* **deps:** update dependency @typescript-eslint/parser to v8.72.2 ([#196](https://github.com/GSTJ/safe-jsx/issues/196)) ([5fcd436](https://github.com/GSTJ/safe-jsx/commit/5fcd436580f70ffe9498be4ef172aa8f05046461))
+* **deps:** update dependency @typescript-eslint/parser to v8.73.0 ([#205](https://github.com/GSTJ/safe-jsx/issues/205)) ([859c204](https://github.com/GSTJ/safe-jsx/commit/859c20498ffbf2b6bb088adb34075d569e721e83))
+* **deps:** update dependency brace-expansion@<1.1.17 to v1.1.22 ([#198](https://github.com/GSTJ/safe-jsx/issues/198)) ([be7c344](https://github.com/GSTJ/safe-jsx/commit/be7c344989a95dbb7b7650fe628243b717bf423a))
+* **deps:** update dependency brace-expansion@>=2.0.0 <2.1.3 to v2.1.8 ([#199](https://github.com/GSTJ/safe-jsx/issues/199)) ([e61ef12](https://github.com/GSTJ/safe-jsx/commit/e61ef12616fdeb0434a214509f76f600f8b71226))
+* **deps:** update dependency conventional-recommended-bump to v12.1.1 ([#184](https://github.com/GSTJ/safe-jsx/issues/184)) ([e1c4f4c](https://github.com/GSTJ/safe-jsx/commit/e1c4f4c5fd08a1c53058cefe85c5f08069e21a91))
+* **deps:** update dependency eslint to v10.14.0 ([#182](https://github.com/GSTJ/safe-jsx/issues/182)) ([8e598b4](https://github.com/GSTJ/safe-jsx/commit/8e598b4a6679146a2709681e11a790377b19b77b))
+* **deps:** update dependency glob@>=10 <14 to v14.0.4 ([#194](https://github.com/GSTJ/safe-jsx/issues/194)) ([a84b9b1](https://github.com/GSTJ/safe-jsx/commit/a84b9b1d799ee6c1551cedeaf2a63b6291d7ca4c))
+* **deps:** update dependency glob@>=10 <14 to v14.0.5 ([#200](https://github.com/GSTJ/safe-jsx/issues/200)) ([5bf9da5](https://github.com/GSTJ/safe-jsx/commit/5bf9da52089b2c80542afe3f770c08851ab35b0b))
+* **deps:** update dependency glob@>=10 <14 to v14.0.6 ([#202](https://github.com/GSTJ/safe-jsx/issues/202)) ([540f713](https://github.com/GSTJ/safe-jsx/commit/540f71387229361620de2d60b0d76a56d5d3cb3a))
+* **deps:** update dependency minimatch@>=9 <11 to v11.0.3 ([#180](https://github.com/GSTJ/safe-jsx/issues/180)) ([35979ac](https://github.com/GSTJ/safe-jsx/commit/35979accc3bbfe3ea6b4120e363c7413c684845d))
+* **deps:** update dependency minimatch@>=9 <11 to v11.0.4 ([#185](https://github.com/GSTJ/safe-jsx/issues/185)) ([26625aa](https://github.com/GSTJ/safe-jsx/commit/26625aa5e1b3d590cf5cd2606f6a38b210c7141e))
+* **deps:** update dependency oxfmt to v0.79.0 ([#208](https://github.com/GSTJ/safe-jsx/issues/208)) ([702b1c3](https://github.com/GSTJ/safe-jsx/commit/702b1c36deec8a0d58c91bc63cfdfb46deaf18e3))
+* **deps:** update dependency oxlint to v1.94.0 ([#210](https://github.com/GSTJ/safe-jsx/issues/210)) ([43841d0](https://github.com/GSTJ/safe-jsx/commit/43841d0d98fab95f811a8a7f05bde67f644a5870))
+* **deps:** update dependency rimraf to v6.1.4 ([#188](https://github.com/GSTJ/safe-jsx/issues/188)) ([05d6ecf](https://github.com/GSTJ/safe-jsx/commit/05d6ecfc00f3aa7894fa7903513d5861048c8b5d))
+* **deps:** update gstj/magic action to v2.0.6 ([#191](https://github.com/GSTJ/safe-jsx/issues/191)) ([c6c3720](https://github.com/GSTJ/safe-jsx/commit/c6c37209292964d0f9c3e1dc49580474e77f5af7))
+* **deps:** update gstj/magic action to v2.0.7 ([#209](https://github.com/GSTJ/safe-jsx/issues/209)) ([802715b](https://github.com/GSTJ/safe-jsx/commit/802715b0a3922c7a307f489d87503653396f5686))
+* **deps:** update gstj/magic action to v2.0.8 ([#213](https://github.com/GSTJ/safe-jsx/issues/213)) ([def4716](https://github.com/GSTJ/safe-jsx/commit/def47162f95de8e45028343586281a662771a4d9))
+* **deps:** update gstj/magic action to v2.1.1 ([#219](https://github.com/GSTJ/safe-jsx/issues/219)) ([4975717](https://github.com/GSTJ/safe-jsx/commit/49757178e3ba08f71c661dc0fe37ad250881aff2))
+* **deps:** update pnpm to v12.17.0 ([#183](https://github.com/GSTJ/safe-jsx/issues/183)) ([a5692fc](https://github.com/GSTJ/safe-jsx/commit/a5692fc25ab2570893a5f040736b7a616702576f))
+* **deps:** update pnpm to v12.18.0 ([#192](https://github.com/GSTJ/safe-jsx/issues/192)) ([d1536c0](https://github.com/GSTJ/safe-jsx/commit/d1536c02ef2282de5e822ec1417cdf94a5e25cfd))
+* **deps:** update pnpm to v12.19.0 ([#197](https://github.com/GSTJ/safe-jsx/issues/197)) ([1dcc238](https://github.com/GSTJ/safe-jsx/commit/1dcc238f7f26feb5b116aab34461e7c7a183ce59))
+* **deps:** update pnpm to v12.20.0 ([#201](https://github.com/GSTJ/safe-jsx/issues/201)) ([910de16](https://github.com/GSTJ/safe-jsx/commit/910de16d9b1c30676bc919b9e42c6698d366efec))
+* **deps:** update pnpm to v12.21.0 ([#204](https://github.com/GSTJ/safe-jsx/issues/204)) ([47b4caa](https://github.com/GSTJ/safe-jsx/commit/47b4caa574fc0e23b9351e24b3ee9af5a1d9417e))
+* **deps:** update pnpm to v12.22.0 ([#211](https://github.com/GSTJ/safe-jsx/issues/211)) ([10c880b](https://github.com/GSTJ/safe-jsx/commit/10c880baf2454c051c18544e485d619b1bc70964))
+* **deps:** update pnpm to v12.23.0 ([#214](https://github.com/GSTJ/safe-jsx/issues/214)) ([5399566](https://github.com/GSTJ/safe-jsx/commit/5399566aa25f6efc39436d0e8c3551b1ce0a0bf0))
+* **deps:** update pnpm/action-setup digest to 73e4699 ([#187](https://github.com/GSTJ/safe-jsx/issues/187)) ([011ded9](https://github.com/GSTJ/safe-jsx/commit/011ded9c1d5bb9475e618d96b64e340cc04915df))
+
 ## [2.0.0](https://github.com/GSTJ/safe-jsx/compare/v1.3.9...v2.0.0) (2026-11-11)
 
 ### ⚠ BREAKING CHANGES
