@@ -50,6 +50,4 @@ if (JSON.stringify(events) !== JSON.stringify(expected)) {
   process.exit(1);
 }
 
-console.log(
-  "greetings workflow event contract passed (issues=opened)",
-);
+console.log("greetings workflow event contract passed (issues=opened)");
