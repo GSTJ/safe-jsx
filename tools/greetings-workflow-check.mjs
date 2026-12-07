@@ -37,9 +37,10 @@ for (const line of lines.slice(onIndex + 1)) {
   }
 }
 
+// Issues only: GitHub's default event policy blocks pull_request_target on
+// public repos, and a fork's pull_request token can't post the greeting.
 const expected = {
   issues: ["opened"],
-  pull_request_target: ["opened"],
 };
 
 if (JSON.stringify(events) !== JSON.stringify(expected)) {
@@ -49,6 +50,4 @@ if (JSON.stringify(events) !== JSON.stringify(expected)) {
   process.exit(1);
 }
 
-console.log(
-  "greetings workflow event contract passed (issues=opened, pull_request_target=opened)",
-);
+console.log("greetings workflow event contract passed (issues=opened)");

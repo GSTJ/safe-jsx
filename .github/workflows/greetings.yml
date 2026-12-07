@@ -1,9 +1,10 @@
 name: Greetings
 
+# Issues only. GitHub now blocks `pull_request_target` on public repos by
+# default, and a plain `pull_request` run from a fork gets a read-only token
+# that can't post the PR greeting, so the PR half is gone.
 on:
   issues:
-    types: [opened]
-  pull_request_target:
     types: [opened]
 
 jobs:
@@ -11,7 +12,6 @@ jobs:
     runs-on: ubuntu-latest
     permissions:
       issues: write
-      pull-requests: write
     steps:
       - uses: actions/first-interaction@1c4688942c71f71d4f5502a26ea67c331730fa4d # v3
         with:
