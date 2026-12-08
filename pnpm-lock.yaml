@@ -225,7 +225,7 @@ importers:
         version: 30.5.2(@types/node@26.6.6)(supports-color@8.1.1)
       magic-codemods:
         specifier: ^1.1.0
-        version: 1.1.6
+        version: 1.1.7
       magic-oxfmt-config:
         specifier: ^1.2.0
         version: 1.2.5(oxfmt@0.79.0)
@@ -234,7 +234,7 @@ importers:
         version: 3.0.0(eslint@10.15.0(supports-color@8.1.1))(oxlint@1.94.0)
       magic-tsconfig:
         specifier: ^1.2.0
-        version: 1.2.4
+        version: 1.2.5
       oxfmt:
         specifier: 0.79.0
         version: 0.79.0
@@ -1813,8 +1813,8 @@ packages:
   lru-cache@5.1.1:
     resolution: {integrity: sha512-KpNARQA3Iwv+jTA0utUVVbrh+Jlrr1Fv0e56GGzAFOXN7dk/FviaDW8LHmK52DlcH4WP2n6gI8vN1aesBFgo9w==}
 
-  magic-codemods@1.1.6:
-    resolution: {integrity: sha512-VKxehr24I8YGabylpdvDztWrURkhMZKupdh2Ojfi9ARbq72OxSxw3ed58PT2ihCBA1hxl+2M1F8TDfs0TzZBsw==}
+  magic-codemods@1.1.7:
+    resolution: {integrity: sha512-0xS0qaQO9MHEJFefMWY2qKF1sNeijg0x1cZqhN9ZwIHDtmcC1oTQ7960hM7mJ66JodWkwZkEt/huznLCUD9tuA==}
     engines: {node: '>=22'}
     hasBin: true
 
@@ -1846,8 +1846,8 @@ packages:
       oxlint:
         optional: true
 
-  magic-tsconfig@1.2.4:
-    resolution: {integrity: sha512-wDcuTfxZ5OlA1dW8G8ijcyUxOCuuyXzyf3OcyV/6SPrmydkiDQIYGFgV+/VM2VqIdObdGuyMSzKM/KXJiWKJ0w==}
+  magic-tsconfig@1.2.5:
+    resolution: {integrity: sha512-rJSxzeNXbYVGlZOwaCu16DAqWUKYA6X1zKxE7aJVJ+IMbomd/AhvjuzfmO1ZdDr5GNl58bpyKcD5+G9/oXXO/g==}
 
   make-dir@4.0.0:
     resolution: {integrity: sha512-hXdUTZYIVOt1Ex//jAQi+wTZZpUpwBj/0QsOzqegb3rGMMeJiSEu5xLHnYfBrRV4RH2+OCSOO95Is/7x1WJ4bw==}
@@ -3937,7 +3937,7 @@ snapshots:
     dependencies:
       yallist: 3.1.1
 
-  magic-codemods@1.1.6:
+  magic-codemods@1.1.7:
     dependencies:
       ts-morph: 28.0.0
 
@@ -3958,7 +3958,7 @@ snapshots:
     optionalDependencies:
       oxlint: 1.94.0
 
-  magic-tsconfig@1.2.4: {}
+  magic-tsconfig@1.2.5: {}
 
   make-dir@4.0.0:
     dependencies:
