@@ -24,6 +24,8 @@ minimumReleaseAge: 20160
 # Magic packages are first-party tooling and can move immediately.
 # Third-party security exceptions remain version-specific.
 minimumReleaseAgeExclude:
+  - magic-oxlint-config@3.0.2
+  - magic-oxlint-plugin@1.2.6
   - glob@14.0.6
   - minimatch@11.0.10
   - cross-spawn@7.1.2
