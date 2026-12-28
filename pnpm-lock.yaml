@@ -246,7 +246,7 @@ importers:
         version: 6.1.5
       safe-publish-latest:
         specifier: ^2.0.0
-        version: 2.0.0
+        version: 2.1.0
       ts-jest:
         specifier: ^29.4.12
         version: 29.4.15(@babel/core@7.29.19(supports-color@8.1.1))(@jest/transform@30.5.2(supports-color@8.1.1))(@jest/types@30.5.1)(babel-jest@30.5.2(@babel/core@7.29.19(supports-color@8.1.1))(supports-color@8.1.1))(jest-util@30.5.1)(jest@30.5.2(@types/node@26.6.12)(supports-color@8.1.1))(typescript@6.0.3)
@@ -2047,8 +2047,8 @@ packages:
     engines: {node: 20 || >=22}
     hasBin: true
 
-  safe-publish-latest@2.0.0:
-    resolution: {integrity: sha512-Qc6L9iNKfNl24X8O4XS31yHo49jX1IH+DsnxHIbCDjoARckTOk0Cj9v8G2IYVvZjj94dc9tjs2WIUtL8epJqvw==}
+  safe-publish-latest@2.1.0:
+    resolution: {integrity: sha512-OcFLE2l8KCQfyixLFbgpcddo89+kVEu1GAxad8Aiy7YPHMEc9zN6Ggthq5Iw++tuJUUHsNGUdd1YzQ7jyvmN0A==}
     engines: {node: '>= 12'}
     hasBin: true
 
@@ -4142,7 +4142,7 @@ snapshots:
       glob: 15.0.3
       package-json-from-dist: 1.0.1
 
-  safe-publish-latest@2.0.0:
+  safe-publish-latest@2.1.0:
     dependencies:
       in-publish: 2.0.1
       semver: 7.8.6
