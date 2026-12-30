@@ -173,11 +173,10 @@ Run `pnpm run audit` to check every installed advisory path and run the
 security regressions. `pnpm audit` remains the raw registry report and still
 reports the locally patched deepmerge version.
 
-The 14-day quarantine remains enabled. Exact exceptions admit minimatch
-11.0.1 (GHSA-g3hv-75wg-m249) and glob 14.0.2 (GHSA-3g3m-2fjr-6pw4).
-Their indispensable dependencies are brace-expansion 5.0.12,
-@isaacs/nonrecursive-glob-match 1.0.1, and path-scurry 3.0.0.
-Scoped overrides cover the installed modern consumers only.
+The 14-day quarantine stays enabled. For GHSA-p9q2-3w37-w9wr, pnpm admits
+minimatch 11.0.25 and the two versions it needs, brace-expansion 5.1.6 and
+@isaacs/nonrecursive-glob-match 1.1.13. The override covers minimatch 9
+through 11.0.24 in the development toolchain.
 
 Deepmerge 4.3.1 has no published fixed release for GHSA-gcqx-w48m-w2h4.
 The local patch defines own data properties in all three merge write paths,
